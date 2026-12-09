@@ -1,6 +1,8 @@
 """Describe Your Cat in One Line entry.
 
 Writes a single specific line about the cat to /output/entry.txt.
+The line is one sentence, 162 characters: the 4 a.m. wake-up,
+the stolen chair, and the plant already on the floor.
 """
 import os
 
